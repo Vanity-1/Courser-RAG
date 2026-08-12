@@ -37,7 +37,7 @@ cp .env.example .env
 
 编辑 .env：
 
-`nv
+`env
 OPENAI_API_KEY=你的密钥
 OPENAI_API_BASE=https://api.openai.com/v1
 OPENAI_MODEL=gpt-5.5
@@ -57,7 +57,7 @@ streamlit run app.py
 A: 可以。embedding 模型采用 ONNX MiniLM-L6-v2，CPU 即可运行；生成回答依赖你配置的模型接口。
 
 **Q: 回答质量不稳定怎么办？**
-A: 先检查上传资料是否完整；可以调整 pp.py 里的 TOP_K；也可以替换更强的大模型。若 Chroma 出现 hnsw 相关错误，删除 storage/ 后重新上传资料即可。
+A: 先检查上传资料是否完整；可以调整 app.py 里的 TOP_K；也可以替换更强的大模型。若 Chroma 出现 hnsw 相关错误，删除 storage/ 后重新上传资料即可。
 
 **Q: 项目里为什么不用更重的 RAG 框架？**
 A: 这里刻意保持最小依赖，方便讲清 RAG 每层职责，也更容易调试和扩展。
