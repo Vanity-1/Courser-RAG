@@ -25,7 +25,7 @@
 
 推荐先建立虚拟环境：
 
-`ash
+`bash
 git clone https://github.com/zhongrongjun1220-dev/courserag-legacy.git
 cd courserag-legacy
 python -m venv .venv
@@ -45,7 +45,7 @@ OPENAI_MODEL=gpt-5.5
 
 启动项目：
 
-`ash
+`bash
 streamlit run app.py
 `
 
